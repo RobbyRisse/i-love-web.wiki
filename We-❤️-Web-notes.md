@@ -1,4 +1,4 @@
-**We <3 Web 13-09-24 Vasilis van Gemert **
+**We <3 Web 13-09-24 Vasilis van Gemert**
 
 
 Vasilis geeft 10 jaar les op hva
