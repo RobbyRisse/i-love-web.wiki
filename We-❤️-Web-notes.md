@@ -14,3 +14,8 @@ onder andere een Binary klok.
 
 Experimenteren vind hij heel belangrijk, maar heel veel websites lijken ontzettend erg op elkaar. 
 het is belangrijk dat websites toegankelijk blijven.
+Mensen die blind zijn gebruiken screenreaders, daarbij leest de reader ook stukjes code voor, zoals H1, H2. 
+daarom is het voor blinde mensen ingewikkeld om een website te gebruiken als er steeds de HTML elementen worden voorgelezen.
+de beste manier om een afbeelding toegankelijk te maken is om er een beschrijvende tekst bij te zetten. 
+
+
