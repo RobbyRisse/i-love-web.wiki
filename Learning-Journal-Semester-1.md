@@ -17,4 +17,15 @@ Maken we media queries mobile first of desktop first?
 Wat is responsive design?
 Wat zijn breakpoints?
 
+Daily Checkout Woensdag - 18/9
+
+Vandaag heb ik samen met Fatima en Karima aan onze squadpage gewerkt, hierbij waren we bezig om de code samen te voegen en aan onze ingeschoten issues te werken, dit gaat goed. Sanne heeft ons tips gegeven over CSS, en ook om zo min mogelijk divs te gebruiken, dit laatste moet ik echt serieuzer gaan nemen als ik mijn websites toegankelijk wilt houden. 
+
+Ik heb geleerd dat ik inplaats van Divs, UL/LI moet gebruiken.
+Ik heb geleerd dat Filter: blur veel cpu kost
+Ik heb geleerd dat text-transform: Uppercase hoofdletters maakt. 
+
+
+
+
  
