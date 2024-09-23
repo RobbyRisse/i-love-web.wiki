@@ -25,6 +25,24 @@ Ik heb geleerd dat ik inplaats van Divs, UL/LI moet gebruiken.
 Ik heb geleerd dat Filter: blur veel cpu kost
 Ik heb geleerd dat text-transform: Uppercase hoofdletters maakt. 
 
+Daily Checkout Maandag - 23/9
+
+Wat heb je vandaag gedaan?
+Vandaag hebben we kennis gemaakt met het nieuwe project en de opdrachtgever.
+Mijn opdrachtgever is Tumi Mundo, hun goal is om een web app te creeren waarmee kinderen van allerlei leeftijden makkelijk meerdere talen kan leren. 
+
+Noem 3 dingen die je vandaag hebt geleerd:
+
+een client briefing/debriefing schrijven, met een opdrachtgever in discussie gaan over hun eindgoal en de juiste vragen stellen om daar bij tot een conclusie te komen die voor beide partijen haalbaar is. 
+
+formuleer twee leervragen over wat je deze week wilt leren.
+
+Ik wil deze week meer leren over mobile first, hoe maak ik het beste een mobile first website?
+hoe maak ik het beste een figma design zo goed mogelijk na?
+
+
+
+
 
 
 
