@@ -40,6 +40,14 @@ formuleer twee leervragen over wat je deze week wilt leren.
 Ik wil deze week meer leren over mobile first, hoe maak ik het beste een mobile first website?
 hoe maak ik het beste een figma design zo goed mogelijk na?
 
+Dinsdag 24/9
+
+Vandaag heb ik een workshop CSS Gradients gevolgd van Sanne.
+het was heel interessant om meer over CSS te leren. ik weet nu verschillende soorten gradients te gebruiken.
+
+Daily Checkout Woensdag 25/9 
+
+
 
 
 
