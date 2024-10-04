@@ -40,6 +40,6 @@ be open minded
 ask yourself what it brings and ask for feedback 
 be ready to spend a lot of time on it.
 
-
+when too much animations it bothers users. 
 
 
