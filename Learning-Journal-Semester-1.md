@@ -50,7 +50,10 @@ Daily Checkout Woensdag 25/9
 
 
 
-
+Daily Checkout Maandag 7/10
+beschrijf de 3 code conventies van vandaag in je learning journal
+schrijf nog  punten waarmee je de leesbaarheid van je html en css kunt verbeteren.
+schrijf op welke conventie je vanaf nu over gaat nemen in je eigen code
 
 
 
