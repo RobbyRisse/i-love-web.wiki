@@ -56,5 +56,10 @@ schrijf nog  punten waarmee je de leesbaarheid van je html en css kunt verbetere
 schrijf op welke conventie je vanaf nu over gaat nemen in je eigen code
 
 
+Daily Checkout Maandag 14/10
+
+We hebben vandaag geleerd over Accessibility, hierbij word gekeken hoe accessible de website is voor alle mensen. dit gaat over blinden en doven maar ook over mensen die bijvoorbeeld alleen een keyboard hebben. hoe bruikbaar is de website. kan je door middel van tab door alle websites heen? hebben alle html elementen een duidelijke naam voor screanreaders? 
+
+schrijf op wat je nog moet doen voor de wcag audit van woensdag. 
 
  
