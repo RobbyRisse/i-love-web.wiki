@@ -44,6 +44,9 @@ Dinsdag 24/9
 
 Vandaag heb ik een workshop CSS Gradients gevolgd van Sanne.
 het was heel interessant om meer over CSS te leren. ik weet nu verschillende soorten gradients te gebruiken.
+voorbeelden van Gradients die ik geleerd heb zijn:
+linear, radial en conic gradients. ik heb met deze gradients verschillende vlaggen van landen nagemaakt. dit ging erg goed. 
+
 
 Daily Checkout Woensdag 25/9 
 
@@ -55,11 +58,17 @@ beschrijf de 3 code conventies van vandaag in je learning journal
 schrijf nog  punten waarmee je de leesbaarheid van je html en css kunt verbeteren.
 schrijf op welke conventie je vanaf nu over gaat nemen in je eigen code
 
+Schrijf CSS selectors in dezelfde volgorde als HTML. 
+HTML en CSS Nesting. Zorg ervoor dat alles netjes ingesprongen in de code staat.
+Media Queries Nesting. Zorg er ook voor dat alle media queries netjes ingesprongen staan. 
 
 Daily Checkout Maandag 14/10
 
 We hebben vandaag geleerd over Accessibility, hierbij word gekeken hoe accessible de website is voor alle mensen. dit gaat over blinden en doven maar ook over mensen die bijvoorbeeld alleen een keyboard hebben. hoe bruikbaar is de website. kan je door middel van tab door alle websites heen? hebben alle html elementen een duidelijke naam voor screanreaders? 
 
-schrijf op wat je nog moet doen voor de wcag audit van woensdag. 
+Ik moet voor woensdag een WCAG audit en lighthouse test doen van een website naar keuze, en daarover presenteren. in dit geval kies ik deze website:
+
+https://dailypaperclothing.com/ 
+
 
  
